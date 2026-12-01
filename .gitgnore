@@ -1,0 +1,6 @@
+nome_modules/
+__pycache__/
+.env*
+git add .
+git commit -m "gitignore"
+git pushgit
