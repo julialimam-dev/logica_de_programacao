@@ -20,3 +20,11 @@ git config --global user.email "julialimam-dev"
 git add .
 git commit -m "aula2"
 git push
+
+## ROTINA PARA ATUALIZAR LOCAL (DOWNLOAD)
+git pull origin main
+
+O main e a branch principal do repositorio
+
+## USO DE BRANCH
+git branch
