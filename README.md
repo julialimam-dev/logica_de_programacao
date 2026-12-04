@@ -28,3 +28,13 @@ O main e a branch principal do repositorio
 
 ## USO DE BRANCH
 git branch
+<!-- listar as branch (ramos da arvore principal) -->
+
+git switch -c aula3
+<!-- criar um nova branch -->
+
+git switch aula3
+<!-- para mudar de branch -->
+
+git push -u origin aula3
+<!-- sempre na primeira vez, depois só use o git push -->
