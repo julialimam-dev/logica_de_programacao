@@ -1,0 +1,6 @@
+print("=" * 30)
+print("Virele")
+print("Moda e Vestuario")
+print("Fortaleza-CE")
+print("(85)9999-0000")
+print("=" * 30)
