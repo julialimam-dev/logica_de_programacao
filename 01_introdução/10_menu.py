@@ -1,0 +1,6 @@
+print("=" * 30)
+print("SISTEMA DE ESTOQUE")
+print("1 - cadastrar produto")
+print("2 - listar produtos")
+print("0 - sair")
+print("=" * 30)
