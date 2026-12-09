@@ -7,4 +7,3 @@ media = (nota1 + nota2) / 2
 print("\nBOLETIM")
 print("Aluno:", nome)
 print("Média:", media)
-
